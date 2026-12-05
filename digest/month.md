@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-05 07:52 UTC
+# Digest RSS mensuel — généré le 2026-12-05 12:39 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -1082,7 +1082,6 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 - **Caroline Fontaine** — La Revue des médias (INA) (via Google Actualités) (2026-11-04 08:25 UTC) — https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0RjJQSGxNYkprMDQ5YjRZd0dUYTBwWHVjWk1qSjcyS2RNVTBHcGxRNnpBQlZSRGJyZXNkOERSWW5PNWprYUs0TDRyS1hEWlpGOEFkczRNMnprZVFvMGVqTlQ4M1dkLXJw?oc=5
 - **« Une logique de survie » : que deviennent les journalistes naufragés de Vincent Bolloré ?** — La Revue des médias (INA) (via Google Actualités) (2026-11-04 08:24 UTC) — https://news.google.com/rss/articles/CBMipwFBVV95cUxNbnhxakREWG5QN0Ixc0lkZFFJdldBdVNqb1BnN2dnUHZZQjVNQndFMnhSY3dRNGotRmJvamFEUUpfRTFIcU5hd1U3X3N6SEpFbE5pMl9KeWMwaDNPZzVPcFJDWVE3Y3VLdTBzUlVFTnlUNHprdjlla3RSbEZXX0ZuQ1Z5aEk4MndYU0lhNWZuWGoxQi1Qd3A2MDNWbVZfWE5NUjh1MmRjUQ?oc=5
 - **Inside the Secretive, Contradictory World of Campaign Ads Funded by AI Super PACs** — Bellingcat (2026-11-02 16:11 UTC) — https://www.bellingcat.com/news/2026/11/02/ai-super-pacs-political-advertising
-- **Channel 1, la chaîne d'info 100 % IA qui n'a jamais vu le jour** — La Revue des médias (INA) (via Google Actualités) (2026-11-02 10:57 UTC) — https://news.google.com/rss/articles/CBMinwFBVV95cUxQQjc2ZVEyQUdoN2NCX2ZqZVo5OHU5YmtrUkFRYUhkZHJJUEFzTF9ISnNuSUpiMUxuTTRKdnd5NmxyMXdkZF80NjhCbzJlTm1qcXFDT21sYjk4dUpSaS05Z21FQVMtYTdxdC13MV9xVzBFOHpZZ2pqMmd5WGdhcWFZUzRKekVmZG5tcXlYUHVKSmVPajl2SVh6UDZtTnJndFU?oc=5
 
 ## 21. Culture
 - **François Boucq, auteur de BD : « New York, ville de convulsions, a fini par devenir notre univers »** — Le Monde (2026-11-30 18:00 UTC) — https://www.lemonde.fr/livres/article/2026/11/30/francois-boucq-auteur-de-bd-new-york-ville-de-convulsions-a-fini-par-devenir-notre-univers_6816675_3260.html
@@ -1257,4 +1256,4 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 
 ---
 
-Total d'entrées sur la période : 1204.
+Total d'entrées sur la période : 1203.

@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-07 08:19 UTC
+# Digest RSS mensuel — généré le 2026-12-07 14:16 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -1079,8 +1079,6 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 - **Retour au terrain et à l’enquête : à l’ère de l’IA, « le journaliste doit sortir du bureau »** — La Revue des médias (INA) (via Google Actualités) (2026-11-06 21:15 UTC) — https://news.google.com/rss/articles/CBMiowFBVV95cUxNUkdMVHBodV9sc2tqcElXNHRnbmxnUnJGeTc4ZEpVYlkyY2xLSWZPenNBMTZsOTFfaEhxQWtXWk1kZ2FkRkJ4dVAyMzBlS0VuOGdXVmlQdHFqV0dvV1p0NmZNZWVlY0JoLTNjNWlVVXpuXzIybW9DeE9KZ19vcHJBRnhDUnZPeEg5V3M3RDlqRDVXQXhfYUFUTENsNmRfY2Y1bG44?oc=5
 - **Comment Olivier Dauvers est devenu le « monsieur conso » préféré des médias** — La Revue des médias (INA) (via Google Actualités) (2026-11-06 06:00 UTC) — https://news.google.com/rss/articles/CBMilgFBVV95cUxPQzR6YldrYUd6bTRtYnlSTnVNNHJ2TUxta3RHVk5XY3UycGpNNGVKVXFkbnlHTzl0UFZ5aEFqbDNOUHpLaTJ1YWlrS3FSZXhYa1c2MjZPZ2llTnJ6dGc4MVI5eW5OaXFrZ184OFNsellHQy1ZOUZ3R3hoYTQtX3dReDhiZTY5R2lMd1Y5Y05PelBXQ0hNWlE?oc=5
 - **How Online Maps Lay Bare the US Military Bases Targeted by Iran** — Bellingcat (2026-11-05 09:46 UTC) — https://www.bellingcat.com/news/2026/11/05/how-online-maps-lay-bare-the-us-military-bases-targeted-by-iran
-- **Caroline Fontaine** — La Revue des médias (INA) (via Google Actualités) (2026-11-04 08:25 UTC) — https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0RjJQSGxNYkprMDQ5YjRZd0dUYTBwWHVjWk1qSjcyS2RNVTBHcGxRNnpBQlZSRGJyZXNkOERSWW5PNWprYUs0TDRyS1hEWlpGOEFkczRNMnprZVFvMGVqTlQ4M1dkLXJw?oc=5
-- **« Une logique de survie » : que deviennent les journalistes naufragés de Vincent Bolloré ?** — La Revue des médias (INA) (via Google Actualités) (2026-11-04 08:24 UTC) — https://news.google.com/rss/articles/CBMipwFBVV95cUxNbnhxakREWG5QN0Ixc0lkZFFJdldBdVNqb1BnN2dnUHZZQjVNQndFMnhSY3dRNGotRmJvamFEUUpfRTFIcU5hd1U3X3N6SEpFbE5pMl9KeWMwaDNPZzVPcFJDWVE3Y3VLdTBzUlVFTnlUNHprdjlla3RSbEZXX0ZuQ1Z5aEk4MndYU0lhNWZuWGoxQi1Qd3A2MDNWbVZfWE5NUjh1MmRjUQ?oc=5
 
 ## 21. Culture
 - **François Boucq, auteur de BD : « New York, ville de convulsions, a fini par devenir notre univers »** — Le Monde (2026-11-30 18:00 UTC) — https://www.lemonde.fr/livres/article/2026/11/30/francois-boucq-auteur-de-bd-new-york-ville-de-convulsions-a-fini-par-devenir-notre-univers_6816675_3260.html
@@ -1255,4 +1253,4 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 
 ---
 
-Total d'entrées sur la période : 1202.
+Total d'entrées sur la période : 1200.

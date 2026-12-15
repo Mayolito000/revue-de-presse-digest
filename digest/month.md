@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-14 20:04 UTC
+# Digest RSS mensuel — généré le 2026-12-15 15:44 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 

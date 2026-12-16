@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-15 23:53 UTC
+# Digest RSS mensuel — généré le 2026-12-16 09:37 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -1072,8 +1072,6 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 - **« Il y a des propos qui blessent » : à Trappes, des habitants affectés par le traitement médiatique de leur ville** — La Revue des médias (INA) (via Google Actualités) (2026-11-18 14:40 UTC) — https://news.google.com/rss/articles/CBMiogFBVV95cUxNeEl6enBUSjQxM0lOeGg5NzIzNHQtTmwxZERoWjhZVEV3YVh5RXdxa0RxSHQwSmptcmRYSjEtSS0taG9YbkZCYTBsQS1xS1dtZkpwaWxfVVR5MG42Y1JDbGRRTm5JNjlCc0tVZ0dUVUk0Ukc4Y1lrQTFZT1lEa2ExNC1hV01iUlBEc1NLOW9WU09sTGV3SlN2WldBeE5tQWRtU3c?oc=5
 - **Christina Genet** — La Revue des médias (INA) (via Google Actualités) (2026-11-16 06:30 UTC) — https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JS2NZZHJuSWI2Mjl5Yk5KTjFYSjN0TTlPSmZVZ2JVTWZhTmJCTXVkZ196OE1ZQjlhRkJ6R01FM3N1c0JuWmE0NEJ3SHdCbGR6R2xRNDV3QTZSQWZGU2gwcTNVZG5zdw?oc=5
 - **Regarder des matchs de foot sur YouTube ? Au Portugal, LiveModeTV bouscule les codes** — La Revue des médias (INA) (via Google Actualités) (2026-11-16 06:30 UTC) — https://news.google.com/rss/articles/CBMilwFBVV95cUxNTnJ4QmVNWTNjd2JqTkhuLS03SkhkQWx6NGFvazhTZG1CUkFMNlFMdnJGQkNSYW1HWkxZOGZiRWVScVdEd213TFpVLVJhLUI3Tjc4elJYanN2T1V3UXhYREltXzcwVTA1RWVrWGhiZmJWUUU4VUprRXNYLXhZeGlhUVNyUUR0a3M3VVVIY2NxYjFUOG9vcHBv?oc=5
-- **Emma Poesy** — La Revue des médias (INA) (via Google Actualités) (2026-11-13 06:01 UTC) — https://news.google.com/rss/articles/CBMiX0FVX3lxTE53VzFNdi1RUjcyRll2QWNsYk8yVUZpZWN3NUNnZGlqNS1PS3VWSzN1d2RlWjNHZnk4VzNKUUExaDZtbDZpblVNUWhpV2szal8tc0ZDV003b3BTbzUxMmpz?oc=5
-- **Le pari du magazine « Phosphore » pour mieux parler aux ados** — La Revue des médias (INA) (via Google Actualités) (2026-11-13 06:00 UTC) — https://news.google.com/rss/articles/CBMikgFBVV95cUxNMWlOOHBpR1Nuak1rR1hGZnhyQy1qbXJfT0RpeUNXMDFLTGxEQVVrLTVKaGIyaHdMVkplM3FhajZVY3Uxa1NfZ09fZTQtYkYwWk80ZDNIWXU4TGllVmhUOWR0UzBIak0xVDJFVDBnUUlrR3F2bnBucnFVcTcxVzZuRm80c1pBV2M1YzF2c0xyOWZMdw?oc=5
 
 ## 21. Culture
 - **François Boucq, auteur de BD : « New York, ville de convulsions, a fini par devenir notre univers »** — Le Monde (2026-11-30 18:00 UTC) — https://www.lemonde.fr/livres/article/2026/11/30/francois-boucq-auteur-de-bd-new-york-ville-de-convulsions-a-fini-par-devenir-notre-univers_6816675_3260.html
@@ -1248,4 +1246,4 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 
 ---
 
-Total d'entrées sur la période : 1195.
+Total d'entrées sur la période : 1193.

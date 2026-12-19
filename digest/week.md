@@ -1,4 +1,4 @@
-# Digest RSS hebdomadaire — généré le 2026-12-18 10:04 UTC
+# Digest RSS hebdomadaire — généré le 2026-12-19 00:54 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-12-07 et le 2026-12-13 (semaine calendaire complète la plus récente, lundi à dimanche). Aucun tri éditorial n'a été fait.
 

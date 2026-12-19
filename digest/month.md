@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-19 05:17 UTC
+# Digest RSS mensuel — généré le 2026-12-19 09:40 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -1070,8 +1070,6 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 - **Manifestations lycéennes et contre la vie chère : les chaînes info ont-elles davantage parlé des revendications ou des violences** — La Revue des médias (INA) (via Google Actualités) (2026-11-23 13:25 UTC) — https://news.google.com/rss/articles/CBMisAFBVV95cUxOSWFfb3FuLWNsaGR1OWhsYmNMLV95OUhEREwwbHB4bS1DdEpPWGJ2dUZHSlg2SW45b2FmLUNKTXBjWUJmM0V0a1VERmN6cG84X1Q1Q1dCQWlVOG1ja1dPczFiS0xUVG9mUHhJa3JEd3VPQV9MWlczLWhqeXJSSEgweFVXOW9mWHNJWWNOS3FkamlfZllkUy02NnVTOE0ycERQXzd0VElqMmlBbzdNT3NvMg?oc=5
 - **Dans les manifestations, il protège des équipes de télé : « Si ton journaliste est agressé, c’est que t’as raté ton boulot** — La Revue des médias (INA) (via Google Actualités) (2026-11-20 06:30 UTC) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNVHAwUmtrb1NqeVNwU3Yzckk2OWtobU5WQUR2VmRCUTNhb2JsdjZQTWtuMndEXy1ZZkpmYnM4WHUyT1Q3Zi1oY1ZpeXJmZXZJTE83REFvdE9FQng3MlNsTmZ4YTdwMkdkaXQxQmFieXhaU1VsQTc3LTlHRjVOOFMtdEo5TXozVGRzTm95SThKLVdQVVMzZDF4V1MwSzAtNVN2Ykx4OGFZVlZFZEJRS0ZTdWZFWQ?oc=5
 - **« Il y a des propos qui blessent » : à Trappes, des habitants affectés par le traitement médiatique de leur ville** — La Revue des médias (INA) (via Google Actualités) (2026-11-18 14:40 UTC) — https://news.google.com/rss/articles/CBMiogFBVV95cUxNeEl6enBUSjQxM0lOeGg5NzIzNHQtTmwxZERoWjhZVEV3YVh5RXdxa0RxSHQwSmptcmRYSjEtSS0taG9YbkZCYTBsQS1xS1dtZkpwaWxfVVR5MG42Y1JDbGRRTm5JNjlCc0tVZ0dUVUk0Ukc4Y1lrQTFZT1lEa2ExNC1hV01iUlBEc1NLOW9WU09sTGV3SlN2WldBeE5tQWRtU3c?oc=5
-- **Christina Genet** — La Revue des médias (INA) (via Google Actualités) (2026-11-16 06:30 UTC) — https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JS2NZZHJuSWI2Mjl5Yk5KTjFYSjN0TTlPSmZVZ2JVTWZhTmJCTXVkZ196OE1ZQjlhRkJ6R01FM3N1c0JuWmE0NEJ3SHdCbGR6R2xRNDV3QTZSQWZGU2gwcTNVZG5zdw?oc=5
-- **Regarder des matchs de foot sur YouTube ? Au Portugal, LiveModeTV bouscule les codes** — La Revue des médias (INA) (via Google Actualités) (2026-11-16 06:30 UTC) — https://news.google.com/rss/articles/CBMilwFBVV95cUxNTnJ4QmVNWTNjd2JqTkhuLS03SkhkQWx6NGFvazhTZG1CUkFMNlFMdnJGQkNSYW1HWkxZOGZiRWVScVdEd213TFpVLVJhLUI3Tjc4elJYanN2T1V3UXhYREltXzcwVTA1RWVrWGhiZmJWUUU4VUprRXNYLXhZeGlhUVNyUUR0a3M3VVVIY2NxYjFUOG9vcHBv?oc=5
 
 ## 21. Culture
 - **François Boucq, auteur de BD : « New York, ville de convulsions, a fini par devenir notre univers »** — Le Monde (2026-11-30 18:00 UTC) — https://www.lemonde.fr/livres/article/2026/11/30/francois-boucq-auteur-de-bd-new-york-ville-de-convulsions-a-fini-par-devenir-notre-univers_6816675_3260.html
@@ -1246,4 +1244,4 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 
 ---
 
-Total d'entrées sur la période : 1193.
+Total d'entrées sur la période : 1191.

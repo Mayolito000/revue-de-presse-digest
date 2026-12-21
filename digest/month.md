@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-20 09:46 UTC
+# Digest RSS mensuel — généré le 2026-12-21 00:44 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -251,9 +251,6 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **Le coût des douze futurs avions PATMAR de la Marine nationale serait aussi élevé que celui du porte-avions France Libre** — Opex360 / Zone Militaire (2026-11-18 17:37 UTC) — https://www.opex360.com/2026/11/18/le-cout-des-douze-futurs-avions-patmar-de-la-marine-nationale-serait-aussi-eleve-que-celui-du-porte-avions-france-libre
 - **MBDA Deutschland et Atmos Space Cargo veulent développer une capacité de «frappe orbitale de précision»** — Opex360 / Zone Militaire (2026-11-18 15:28 UTC) — https://www.opex360.com/2026/11/18/mbda-deutschland-et-atmos-space-cargo-veulent-developper-une-capacite-de-frappe-orbitale-de-precision
 - **Washington propose de vendre deux systèmes d’artillerie M142 HIMARS à l’Albanie pour 210 millions de dollars** — Opex360 / Zone Militaire (2026-11-18 12:04 UTC) — https://www.opex360.com/2026/11/18/washington-propose-de-vendre-deux-systemes-dartillerie-m142-himars-a-lalbanie-pour-210-millions-de-dollars
-- **La France réaffirme son soutien au projet européen HYDIS², dédié à la défense contre les missiles hypersoniques** — Opex360 / Zone Militaire (2026-11-17 18:27 UTC) — https://www.opex360.com/2026/11/17/la-france-reaffirme-son-soutien-au-projet-europeen-hydis%c2%b2-dedie-a-la-defense-contre-les-missiles-hypersoniques
-- **Un char Leopard 2 ukrainien a « survécu » à 45 impacts de drones FPV** — Opex360 / Zone Militaire (2026-11-17 17:37 UTC) — https://www.opex360.com/2026/11/17/un-char-leopard-2-ukrainien-a-survecu-a-45-impacts-de-drones-fpv
-- **Deux bombardiers stratégiques russes Tu-95 sont arrivés au Vietnam… après avoir violé l’espace aérien japonais** — Opex360 / Zone Militaire (2026-11-17 16:02 UTC) — https://www.opex360.com/2026/11/17/deux-bombardiers-strategiques-russes-tu-95-sont-arrives-au-vietnam-apres-avoir-viole-lespace-aerien-japonais
 
 ## 4. Économie française et social
 - **Lessive, savon : les éco-recharges sont-elles vraiment un bon plan ?** — franceinfo (2026-11-30 21:47 UTC) — https://www.franceinfo.fr/economie/lessive-savon-les-eco-recharges-sont-elles-vraiment-un-bon-plan_8307576.html#xtor=RSS-3-%5Beconomie%5D
@@ -1244,4 +1241,4 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 
 ---
 
-Total d'entrées sur la période : 1191.
+Total d'entrées sur la période : 1188.

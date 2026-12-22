@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-21 11:14 UTC
+# Digest RSS mensuel — généré le 2026-12-22 02:52 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -247,10 +247,6 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **La Malaisie envisage de commander 36 canons LG1 de 105 mm supplémentaires à KNDS France** — Opex360 / Zone Militaire (2026-11-19 17:34 UTC) — https://www.opex360.com/2026/11/19/la-malaisie-envisage-de-commander-36-canons-lg1-de-105-mm-supplementaires-a-knds-france
 - **La France et la Suède ont mené leur premier exercice aérien de dissuasion nucléaire avancée** — Opex360 / Zone Militaire (2026-11-19 16:16 UTC) — https://www.opex360.com/2026/11/19/la-france-et-la-suede-ont-mene-leur-premier-exercice-aerien-de-dissuasion-nucleaire-avancee
 - **Le ministère des Armées a commandé 72 000 fusils d’assaut HK416F supplémentaires auprès d’Heckler & Koch** — Opex360 / Zone Militaire (2026-11-19 12:04 UTC) — https://www.opex360.com/2026/11/19/le-ministere-des-armees-a-commande-72-000-fusils-dassaut-hk416f-supplementaires-aupres-dheckler-koch
-- **Grâce au BIC, l’armée de Terre entraîne ses artilleurs sans tirer un seul obus** — Opex360 / Zone Militaire (2026-11-18 18:47 UTC) — https://www.opex360.com/2026/11/18/grace-au-bic-larmee-de-terre-entraine-ses-artilleurs-sans-tirer-un-seul-obus
-- **Le coût des douze futurs avions PATMAR de la Marine nationale serait aussi élevé que celui du porte-avions France Libre** — Opex360 / Zone Militaire (2026-11-18 17:37 UTC) — https://www.opex360.com/2026/11/18/le-cout-des-douze-futurs-avions-patmar-de-la-marine-nationale-serait-aussi-eleve-que-celui-du-porte-avions-france-libre
-- **MBDA Deutschland et Atmos Space Cargo veulent développer une capacité de «frappe orbitale de précision»** — Opex360 / Zone Militaire (2026-11-18 15:28 UTC) — https://www.opex360.com/2026/11/18/mbda-deutschland-et-atmos-space-cargo-veulent-developper-une-capacite-de-frappe-orbitale-de-precision
-- **Washington propose de vendre deux systèmes d’artillerie M142 HIMARS à l’Albanie pour 210 millions de dollars** — Opex360 / Zone Militaire (2026-11-18 12:04 UTC) — https://www.opex360.com/2026/11/18/washington-propose-de-vendre-deux-systemes-dartillerie-m142-himars-a-lalbanie-pour-210-millions-de-dollars
 
 ## 4. Économie française et social
 - **Lessive, savon : les éco-recharges sont-elles vraiment un bon plan ?** — franceinfo (2026-11-30 21:47 UTC) — https://www.franceinfo.fr/economie/lessive-savon-les-eco-recharges-sont-elles-vraiment-un-bon-plan_8307576.html#xtor=RSS-3-%5Beconomie%5D
@@ -1066,7 +1062,6 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 - **Avant la présidentielle, des journalistes s’outillent pour faire face aux ingérences étrangères** — La Revue des médias (INA) (via Google Actualités) (2026-11-24 09:56 UTC) — https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3RoVk9nZENGUV9oUEh6LWZCQmEyM3MxLUI2aFNSWkk2eXhHOXpzX242ZlViV1FBaS1jenZubTR3SGY4TnRmRXJFTzZ4cEdHTXRwMndkekJTejlZbEFPeDZOZGFUaEJpeUxZM0RmTi1YZEc1ZGk2MUdHejNkSzR4WXJYMFplUkVoYk5aNjA3TFdJV1U3a2lqUmFrR0M5RWp1aGphM1J1NEpkanBEWVZV?oc=5
 - **Manifestations lycéennes et contre la vie chère : les chaînes info ont-elles davantage parlé des revendications ou des violences** — La Revue des médias (INA) (via Google Actualités) (2026-11-23 13:25 UTC) — https://news.google.com/rss/articles/CBMisAFBVV95cUxOSWFfb3FuLWNsaGR1OWhsYmNMLV95OUhEREwwbHB4bS1DdEpPWGJ2dUZHSlg2SW45b2FmLUNKTXBjWUJmM0V0a1VERmN6cG84X1Q1Q1dCQWlVOG1ja1dPczFiS0xUVG9mUHhJa3JEd3VPQV9MWlczLWhqeXJSSEgweFVXOW9mWHNJWWNOS3FkamlfZllkUy02NnVTOE0ycERQXzd0VElqMmlBbzdNT3NvMg?oc=5
 - **Dans les manifestations, il protège des équipes de télé : « Si ton journaliste est agressé, c’est que t’as raté ton boulot** — La Revue des médias (INA) (via Google Actualités) (2026-11-20 06:30 UTC) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNVHAwUmtrb1NqeVNwU3Yzckk2OWtobU5WQUR2VmRCUTNhb2JsdjZQTWtuMndEXy1ZZkpmYnM4WHUyT1Q3Zi1oY1ZpeXJmZXZJTE83REFvdE9FQng3MlNsTmZ4YTdwMkdkaXQxQmFieXhaU1VsQTc3LTlHRjVOOFMtdEo5TXozVGRzTm95SThKLVdQVVMzZDF4V1MwSzAtNVN2Ykx4OGFZVlZFZEJRS0ZTdWZFWQ?oc=5
-- **« Il y a des propos qui blessent » : à Trappes, des habitants affectés par le traitement médiatique de leur ville** — La Revue des médias (INA) (via Google Actualités) (2026-11-18 14:40 UTC) — https://news.google.com/rss/articles/CBMiogFBVV95cUxNeEl6enBUSjQxM0lOeGg5NzIzNHQtTmwxZERoWjhZVEV3YVh5RXdxa0RxSHQwSmptcmRYSjEtSS0taG9YbkZCYTBsQS1xS1dtZkpwaWxfVVR5MG42Y1JDbGRRTm5JNjlCc0tVZ0dUVUk0Ukc4Y1lrQTFZT1lEa2ExNC1hV01iUlBEc1NLOW9WU09sTGV3SlN2WldBeE5tQWRtU3c?oc=5
 
 ## 21. Culture
 - **François Boucq, auteur de BD : « New York, ville de convulsions, a fini par devenir notre univers »** — Le Monde (2026-11-30 18:00 UTC) — https://www.lemonde.fr/livres/article/2026/11/30/francois-boucq-auteur-de-bd-new-york-ville-de-convulsions-a-fini-par-devenir-notre-univers_6816675_3260.html
@@ -1241,4 +1236,4 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 
 ---
 
-Total d'entrées sur la période : 1188.
+Total d'entrées sur la période : 1183.

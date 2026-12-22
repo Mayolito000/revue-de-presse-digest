@@ -1,4 +1,4 @@
-# Digest RSS hebdomadaire — généré le 2026-12-22 06:46 UTC
+# Digest RSS hebdomadaire — généré le 2026-12-22 10:50 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-12-14 et le 2026-12-20 (semaine calendaire complète la plus récente, lundi à dimanche). Aucun tri éditorial n'a été fait.
 
@@ -554,6 +554,7 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **Jacqueline Bloch, la physicienne qui habille la lumière de matière** — Le Monde (2026-12-17 16:00 UTC) — https://www.lemonde.fr/sciences/article/2026/12/17/jacqueline-bloch-la-physicienne-qui-habille-la-lumiere-de-matiere_6822576_1650684.html
 
 ## 13. Environnement et climat
+- **Ce que coûtent et rapportent les trottoirs et les rues de Paris, qui les finance et comment : un casse-tête exposé au grand jour** — Le Monde (2026-12-20 17:30 UTC) — https://www.lemonde.fr/economie/article/2026/12/20/ce-que-coutent-et-rapportent-les-trottoirs-et-les-rues-de-paris-qui-les-financent-et-comment-un-casse-tete-expose-au-grand-jour_6823777_3234.html
 - **Fini le « made in China » : ils se lancent dans les jeux de société écolos et français** — Reporterre (2026-12-20 06:00 UTC) — https://reporterre.net/Fini-le-made-in-China-ils-se-lancent-dans-les-jeux-de-societe-ecolos-et-francais
 - **D’où vient l’uranium dont a besoin la France pour faire tourner ses réacteurs nucléaires ? Les graphiques pour comprendre** — Le Monde (2026-12-19 16:00 UTC) — https://www.lemonde.fr/les-decodeurs/article/2026/12/19/d-ou-vient-l-uranium-dont-a-besoin-la-france-pour-faire-tourner-ses-reacteurs-nucleaires-les-graphiques-pour-comprendre_6823430_4355770.html
 - **Eprouvé par le changement climatique, le « système Neste », un réseau hydraulique crucial pour alimenter les départements aux pieds des Pyrénées, atteint ses limites** — Le Monde (2026-12-19 14:00 UTC) — https://www.lemonde.fr/planete/article/2026/12/19/eprouve-par-le-changement-climatique-le-systeme-neste-un-reseau-hydraulique-crucial-pour-alimenter-les-departements-aux-pieds-des-pyrenees-atteint-ses-limites_6823427_3244.html
@@ -593,7 +594,6 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **Toujours pressé ? Reprenez le contrôle de votre temps avec ce calendrier écologiste et révolutionnaire** — Reporterre (2026-12-17 06:00 UTC) — https://reporterre.net/Le-calendrier-ecologiste-de-Reporterre-est-disponible-reprenez-le-controle-du-temps
 - **En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt** — Le Monde (2026-12-17 05:00 UTC) — https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html
 - **Dans le Vercors, Pont-en-Royans contraint de sacrifier un quartier en raison de la multiplication des éboulements** — Le Monde (2026-12-17 05:00 UTC) — https://www.lemonde.fr/planete/article/2026/12/17/dans-le-vercors-pont-en-royans-contraint-de-sacrifier-un-quartier-en-raison-de-la-multiplication-des-eboulements_6822499_3244.html
-- **Climate change will drive ‘catastrophic’ mass coral bleaching over next six months** — Carbon Brief (2026-12-16 23:01 UTC) — https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months
 
 ## 14. Agriculture et alimentation
 - **Comment Jean-Baptiste Bellier gère son système céréalier économe** — La France Agricole (via Google Actualités) (2026-12-20 07:29 UTC) — https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUXhUYnJzaUVlUVBiVlNFRmxCT2o3TXNZT3N2SW1YYkNqc2dEZXNwcktRV1otbEVkdVl2Y29VMDc2LUZrNlZCM0lhTkhCUDlBQ0tjLVNVU3ZnRXJWUUtpaXJOcFJyVlFfQjNTOXBtMlAwY1NFM3JlOXpTNkxqdlM1bGFRcWJuLXAwLWhHbzVBcEFJbEFTVEZLakluZ3dpNnNLNGE3WXJBVWZvanE4UmtJOEpJVEJ5VlJQaFZr0gHAAUFVX3lxTE9reHpJT1lVcDVjaS03aE15UGp4aHBEYVFNTTJfWU81RlI3dHpOUm9VR3JWMkRIYXVXU1I2dzJmUVZnUjBJaF9seWVCSnQ0dllJVnc5bDczNFBUN2p4UjJsU3FmVTdubnN3VC1NMHpOUE81RE9PR25sTFpKOUZqOXg5OXh6cDNtakVsSm1nbVdsRGoxMVgxTTE3MGlWNllCSTZJdVN4dXhUa214U0tkenlSVnprV3p1ZHh0aVhMUkdZeQ?oc=5

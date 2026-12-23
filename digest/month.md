@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-23 06:05 UTC
+# Digest RSS mensuel — généré le 2026-12-23 10:58 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -1057,7 +1057,6 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 - **Avant la présidentielle, des journalistes s’outillent pour faire face aux ingérences étrangères** — La Revue des médias (INA) (via Google Actualités) (2026-11-24 09:56 UTC) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQOXZaT1NodHl1T20xR1NFdG9uWFc2UXZJajFVYVlIT3FCWmVkWE9MWWh6andJNVM4VmJrNVVMN1VscnRDaGtwQnp2WS1SUURPWVo5YnNDeWlqVGZPUnpqaVVUekhBUllFY1hiMXdsUC1hdm5HOUF4MDNZc2w3b0t3bVZWaEVKandPWGF6alNKX1hmM0haMGY5Vk9TTHlBSGVPTFJuSFdhQnJxb0hqLUpQSQ?oc=5
 - **Avant la présidentielle, des journalistes s’outillent pour faire face aux ingérences étrangères** — La Revue des médias (INA) (via Google Actualités) (2026-11-24 09:56 UTC) — https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3RoVk9nZENGUV9oUEh6LWZCQmEyM3MxLUI2aFNSWkk2eXhHOXpzX242ZlViV1FBaS1jenZubTR3SGY4TnRmRXJFTzZ4cEdHTXRwMndkekJTejlZbEFPeDZOZGFUaEJpeUxZM0RmTi1YZEc1ZGk2MUdHejNkSzR4WXJYMFplUkVoYk5aNjA3TFdJV1U3a2lqUmFrR0M5RWp1aGphM1J1NEpkanBEWVZV?oc=5
 - **Manifestations lycéennes et contre la vie chère : les chaînes info ont-elles davantage parlé des revendications ou des violences** — La Revue des médias (INA) (via Google Actualités) (2026-11-23 13:25 UTC) — https://news.google.com/rss/articles/CBMisAFBVV95cUxOSWFfb3FuLWNsaGR1OWhsYmNMLV95OUhEREwwbHB4bS1DdEpPWGJ2dUZHSlg2SW45b2FmLUNKTXBjWUJmM0V0a1VERmN6cG84X1Q1Q1dCQWlVOG1ja1dPczFiS0xUVG9mUHhJa3JEd3VPQV9MWlczLWhqeXJSSEgweFVXOW9mWHNJWWNOS3FkamlfZllkUy02NnVTOE0ycERQXzd0VElqMmlBbzdNT3NvMg?oc=5
-- **Dans les manifestations, il protège des équipes de télé : « Si ton journaliste est agressé, c’est que t’as raté ton boulot** — La Revue des médias (INA) (via Google Actualités) (2026-11-20 06:30 UTC) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNVHAwUmtrb1NqeVNwU3Yzckk2OWtobU5WQUR2VmRCUTNhb2JsdjZQTWtuMndEXy1ZZkpmYnM4WHUyT1Q3Zi1oY1ZpeXJmZXZJTE83REFvdE9FQng3MlNsTmZ4YTdwMkdkaXQxQmFieXhaU1VsQTc3LTlHRjVOOFMtdEo5TXozVGRzTm95SThKLVdQVVMzZDF4V1MwSzAtNVN2Ykx4OGFZVlZFZEJRS0ZTdWZFWQ?oc=5
 
 ## 21. Culture
 - **François Boucq, auteur de BD : « New York, ville de convulsions, a fini par devenir notre univers »** — Le Monde (2026-11-30 18:00 UTC) — https://www.lemonde.fr/livres/article/2026/11/30/francois-boucq-auteur-de-bd-new-york-ville-de-convulsions-a-fini-par-devenir-notre-univers_6816675_3260.html
@@ -1232,4 +1231,4 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 
 ---
 
-Total d'entrées sur la période : 1179.
+Total d'entrées sur la période : 1178.

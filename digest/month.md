@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-22 10:50 UTC
+# Digest RSS mensuel — généré le 2026-12-23 01:45 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -243,10 +243,6 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **L’Argentine envisage l’achat de trois corvettes FCX20 auprès de l’Italie** — Opex360 / Zone Militaire (2026-11-20 17:44 UTC) — https://www.opex360.com/2026/11/20/largentine-envisage-lachat-de-trois-corvettes-fcx20-aupres-de-litalie
 - **Le ministère des Armées veut porter la production française d’obus de 155 mm à 150 000 unités par an d’ici 2029** — Opex360 / Zone Militaire (2026-11-20 15:44 UTC) — https://www.opex360.com/2026/11/20/le-ministere-des-armees-porter-la-production-dobus-de-155-mm-a-150-000-exemplaires-par-an-dici-2029
 - **Deux missiles et un drone d’attaque russes sont tombés en Pologne, près de la zone où se déroule l’exercice KOALICJA** — Opex360 / Zone Militaire (2026-11-20 12:04 UTC) — https://www.opex360.com/2026/11/20/deux-missiles-et-un-drone-dattaque-russes-sont-tombes-en-pologne-pres-de-la-zone-ou-se-deroule-lexercice-koalicja
-- **Utilisé par la Marine nationale, le Camcopter S100 peut aussi être configuré en «porte-drones»** — Opex360 / Zone Militaire (2026-11-19 18:40 UTC) — https://www.opex360.com/2026/11/19/utilise-par-la-marine-nationale-le-camcopter-s100-peut-aussi-etre-configure-en-porte-drones
-- **La Malaisie envisage de commander 36 canons LG1 de 105 mm supplémentaires à KNDS France** — Opex360 / Zone Militaire (2026-11-19 17:34 UTC) — https://www.opex360.com/2026/11/19/la-malaisie-envisage-de-commander-36-canons-lg1-de-105-mm-supplementaires-a-knds-france
-- **La France et la Suède ont mené leur premier exercice aérien de dissuasion nucléaire avancée** — Opex360 / Zone Militaire (2026-11-19 16:16 UTC) — https://www.opex360.com/2026/11/19/la-france-et-la-suede-ont-mene-leur-premier-exercice-aerien-de-dissuasion-nucleaire-avancee
-- **Le ministère des Armées a commandé 72 000 fusils d’assaut HK416F supplémentaires auprès d’Heckler & Koch** — Opex360 / Zone Militaire (2026-11-19 12:04 UTC) — https://www.opex360.com/2026/11/19/le-ministere-des-armees-a-commande-72-000-fusils-dassaut-hk416f-supplementaires-aupres-dheckler-koch
 
 ## 4. Économie française et social
 - **Lessive, savon : les éco-recharges sont-elles vraiment un bon plan ?** — franceinfo (2026-11-30 21:47 UTC) — https://www.franceinfo.fr/economie/lessive-savon-les-eco-recharges-sont-elles-vraiment-un-bon-plan_8307576.html#xtor=RSS-3-%5Beconomie%5D
@@ -1236,4 +1232,4 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 
 ---
 
-Total d'entrées sur la période : 1183.
+Total d'entrées sur la période : 1179.

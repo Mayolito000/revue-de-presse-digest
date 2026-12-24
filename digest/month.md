@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-23 10:58 UTC
+# Digest RSS mensuel — généré le 2026-12-24 01:55 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -239,10 +239,6 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **La France et le Royaume-Uni préparent une «feuille de route» pour développer le successeur du missile air-air METEOR** — Opex360 / Zone Militaire (2026-11-21 15:27 UTC) — https://www.opex360.com/2026/11/21/la-france-et-le-royaume-uni-preparent-une-feuille-de-route-pour-developper-le-successeur-du-missile-air-air-meteor
 - **La Belgique valide sa participation au programme d’Engin du génie de combat, lancé par la France** — Opex360 / Zone Militaire (2026-11-21 12:55 UTC) — https://www.opex360.com/2026/11/21/la-belgique-valide-sa-participation-au-programme-dengin-du-genie-de-combat-lance-par-la-france
 - **Le sous-marin nucléaire d’attaque De Grasse a été officiellement admis au service actif** — Opex360 / Zone Militaire (2026-11-21 11:44 UTC) — https://www.opex360.com/2026/11/21/le-sous-marin-nucleaire-dattaque-de-grasse-a-ete-officiellement-admis-au-service-actif
-- **Comme prévu, la Marine nationale a reçu son troisième avion de surveillance maritime «Albatros» en 2026** — Opex360 / Zone Militaire (2026-11-20 18:34 UTC) — https://www.opex360.com/2026/11/20/comme-prevu-la-marine-nationale-a-recu-son-troisieme-avion-de-surveillance-maritime-albatros-en-2026
-- **L’Argentine envisage l’achat de trois corvettes FCX20 auprès de l’Italie** — Opex360 / Zone Militaire (2026-11-20 17:44 UTC) — https://www.opex360.com/2026/11/20/largentine-envisage-lachat-de-trois-corvettes-fcx20-aupres-de-litalie
-- **Le ministère des Armées veut porter la production française d’obus de 155 mm à 150 000 unités par an d’ici 2029** — Opex360 / Zone Militaire (2026-11-20 15:44 UTC) — https://www.opex360.com/2026/11/20/le-ministere-des-armees-porter-la-production-dobus-de-155-mm-a-150-000-exemplaires-par-an-dici-2029
-- **Deux missiles et un drone d’attaque russes sont tombés en Pologne, près de la zone où se déroule l’exercice KOALICJA** — Opex360 / Zone Militaire (2026-11-20 12:04 UTC) — https://www.opex360.com/2026/11/20/deux-missiles-et-un-drone-dattaque-russes-sont-tombes-en-pologne-pres-de-la-zone-ou-se-deroule-lexercice-koalicja
 
 ## 4. Économie française et social
 - **Lessive, savon : les éco-recharges sont-elles vraiment un bon plan ?** — franceinfo (2026-11-30 21:47 UTC) — https://www.franceinfo.fr/economie/lessive-savon-les-eco-recharges-sont-elles-vraiment-un-bon-plan_8307576.html#xtor=RSS-3-%5Beconomie%5D
@@ -1231,4 +1227,4 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 
 ---
 
-Total d'entrées sur la période : 1178.
+Total d'entrées sur la période : 1174.

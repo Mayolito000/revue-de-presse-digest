@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-24 10:57 UTC
+# Digest RSS mensuel — généré le 2026-12-25 01:50 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -236,9 +236,6 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **Les forces ukrainiennes ont coulé une corvette russe dans le port de Benghazi, en Libye** — Opex360 / Zone Militaire (2026-11-23 11:55 UTC) — https://www.opex360.com/2026/11/23/les-forces-ukrainiennes-ont-coule-une-corvette-russe-dans-le-port-de-benghazi-en-libye
 - **La Pologne confirme son intérêt pour l’hélicoptère de transport lourd américain CH-47 Chinook** — Opex360 / Zone Militaire (2026-11-22 12:32 UTC) — https://www.opex360.com/2026/11/22/la-pologne-confirme-son-interet-pour-lhelicoptere-de-transport-lourd-americain-ch-47-chinook
 - **L’armée de l’Air & de l’Espace teste à la capacité du Rafale à être mis en œuvre depuis une autoroute** — Opex360 / Zone Militaire (2026-11-22 11:43 UTC) — https://www.opex360.com/2026/11/22/larmee-de-lair-de-lespace-teste-a-la-capacite-du-rafale-a-etre-mis-en-oeuvre-depuis-une-autoroute
-- **La France et le Royaume-Uni préparent une «feuille de route» pour développer le successeur du missile air-air METEOR** — Opex360 / Zone Militaire (2026-11-21 15:27 UTC) — https://www.opex360.com/2026/11/21/la-france-et-le-royaume-uni-preparent-une-feuille-de-route-pour-developper-le-successeur-du-missile-air-air-meteor
-- **La Belgique valide sa participation au programme d’Engin du génie de combat, lancé par la France** — Opex360 / Zone Militaire (2026-11-21 12:55 UTC) — https://www.opex360.com/2026/11/21/la-belgique-valide-sa-participation-au-programme-dengin-du-genie-de-combat-lance-par-la-france
-- **Le sous-marin nucléaire d’attaque De Grasse a été officiellement admis au service actif** — Opex360 / Zone Militaire (2026-11-21 11:44 UTC) — https://www.opex360.com/2026/11/21/le-sous-marin-nucleaire-dattaque-de-grasse-a-ete-officiellement-admis-au-service-actif
 
 ## 4. Économie française et social
 - **Lessive, savon : les éco-recharges sont-elles vraiment un bon plan ?** — franceinfo (2026-11-30 21:47 UTC) — https://www.franceinfo.fr/economie/lessive-savon-les-eco-recharges-sont-elles-vraiment-un-bon-plan_8307576.html#xtor=RSS-3-%5Beconomie%5D
@@ -1227,4 +1224,4 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 
 ---
 
-Total d'entrées sur la période : 1174.
+Total d'entrées sur la période : 1171.

@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-26 05:58 UTC
+# Digest RSS mensuel — généré le 2026-12-26 10:39 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -965,10 +965,6 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **Pierre Merle : Il faut repenser conjointement l’organisation du lycée et de Parcoursup** — Café pédagogique (via Google Actualités) (2026-11-24 04:48 UTC) — https://news.google.com/rss/articles/CBMixgFBVV95cUxOeXN4blhya1I3M3JLblhFOG9xVDRDSU1SXy1Ld1VFRUtFa2Jra1lhU0NQWmlrelR6Zkw5ekR4TktZejJJRlVTUmx0Q0lScEkzaGkzazExSXhWN1duVWVZM25FaHJ5OXJhUnF3MUtlRGo2S0ZMS3dfbHNSZjZ2WEFUWDR1VW42dFpNSXFzNlVoMEFqY1g3M2pMTGdrUW9FYVdXTFZJY0VmYzVWQ1d2eC11TE92M0dmRGRhRHlidTYwNV80VjNXNWc?oc=5
 - **Présidentielle : le Cnal interpelle les candidats sur l’École publique** — Café pédagogique (via Google Actualités) (2026-11-24 04:35 UTC) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPc3U0NHZvNjlPeWRhLWdpZWVRQTFyZm9lWXB3cXdHcHVfU2xTSk9sNkctX0pIZFhGLW5mbkhYZTNzOTFCSzA1ZWtlREo5c0daNHFoZ0JxR1B3dDZCSmJJMHNWUnVjRlZjalAydzQ5Qk1RRHZValVHTDk5N0tJODJOSnZPM0VxY2doNUpPZUZ6cy04dmVOalFEMm1NX3lxbzFySTRGN1VmNmFzR24yeE9lZQ?oc=5
 - **Et si votre idée faisait école ? Candidatez au Forum du Café pédagogique 2027 !** — Café pédagogique (via Google Actualités) (2026-11-23 22:36 UTC) — https://news.google.com/rss/articles/CBMipgFBVV95cUxQX1BlQnZLUUdSYTBRYU5uY2FOTmFib01VN3RrVWFQMWpIU0FqWFRwZEsxcXJkVGRtU01wc193R2IzYXhjNTVPV0o1N203ZDJ3UzhZZlRsanhwS0pDOEpFOFpNdy16MDc2RW5jRlRSa3JrV3hIRldWZ2gxZm5zMnFtR0xEYkprdEEyMnRmZERDX1lVV0U4WVNFN2pCM1lWSjVxUy1FT1ZR?oc=5
-- **Droits des enfants : les villes éducatrices réaffirment leur engagement** — Café pédagogique (via Google Actualités) (2026-11-23 07:36 UTC) — https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1FkLVpiMGVJSEhhZkQ5UG8tUkxBb2dGQjY0UDBqREtwcFNzWDdYdVN5ZFV0eHZGRkczdU1uTk9KdFhoWldaREd4YnJBTWdnWld6Z2VBRmE2SlR1M1lOMXFtMXZMZkJ4RlhtWHlJYkE2OUctbEhmeGNENnd6UTltWGR3QnRJd0p0UV9nbWdGV05QSnZCSGJrR0x6NXNsOFBkMEFFMXYyRWFRbGIxYXBhamppWQ?oc=5
-- **Corse-du-Sud : Dominique Poggioli reconduit pour quatre ans à la tête de l'Éducation nationale** — Café pédagogique (via Google Actualités) (2026-11-23 07:36 UTC) — https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVFFuS3lUVmtxdW1ZQlVSY2Z2WTk3cFd3OHlmQnhLaHVBeHNBbWxRZWJuckx6ellCTkVOUUZYYnZwR2JTSGhTdmE1M0l0dVZBZTI0VVp3aE1jX1BWclVRNFkxVmJfZmJwZHBpRVdIeDljX2NuazA5VUVXcHlfTXNfaW10M3ZEeUs1ZDFnOVlrWmdXM2dSVW5QZnA3aTFsZW5JcmFmRWU4b0FTU3FsclZBbHN1QUNCMTVtclh1SUZ2RVNNTElvT2pGUU5BcEd4OFJF?oc=5
-- **Élections lycéennes : le ministère divise par deux les délais électoraux** — Café pédagogique (via Google Actualités) (2026-11-23 06:29 UTC) — https://news.google.com/rss/articles/CBMitAFBVV95cUxPZUZrbkdaU0ZybDFCTTBsaDlSVzRicUZCZU9UXzI3aGxycXFzNldzSmh0U25Rd3pCcThVbFh6cXhPX1RSdnZsZkJJcFI2cVlXRWtLaG9LVmR4NXVKOFVDeXZSc2loRUJDVVNyalFpMU1OQkFfdmZZUGkzNjBITnhiWmI5ZmJGLU45WG5Tc0FRV2g4dU52YnFqWHB1NjlQdDBhRmN0Z3dTUGZRQUV5d3pVMDBIbDY?oc=5
-- **Un nouvel Odysseum** — Café pédagogique (via Google Actualités) (2026-11-23 06:00 UTC) — https://news.google.com/rss/articles/CBMib0FVX3lxTE1POU8tMkw3QnpOZXJnSnF2VkktY1pCT3U1b1EzMVFGek82cks1d0laMlpDby1Ha2VyU290ZTAtZzBGSHR5SzhhQjFZbC0zSjJEd2dVXzV3VUtjUU1GdUdrSjRheUxLcHp4S09qdTA1cw?oc=5
 
 ## 17. Société et migrations
 - **« Nicolas Sarkozy a joué un rôle déterminant dans la constitution de l’association de malfaiteurs » : ce que contient l’arrêt du procès en appel** — Le Monde (2026-11-30 21:17 UTC) — https://www.lemonde.fr/societe/article/2026/11/30/ce-que-contient-l-arret-du-proces-en-appel-de-l-affaire-libyenne-nicolas-sarkozy-a-joue-un-role-determinant-dans-la-constitution-de-l-association-de-malfaiteurs_6816691_3224.html
@@ -1216,4 +1212,4 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 
 ---
 
-Total d'entrées sur la période : 1163.
+Total d'entrées sur la période : 1159.

@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-25 11:08 UTC
+# Digest RSS mensuel — généré le 2026-12-26 01:46 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -234,8 +234,6 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **Le comité d’entreprise allemand d’Airbus exige le lancement immédiat d’un projet d’avion de combat de 6e génération** — Opex360 / Zone Militaire (2026-11-23 17:26 UTC) — https://www.opex360.com/2026/11/23/le-comite-dentreprise-allemand-dairbus-exige-le-lancement-immediat-dun-projet-davion-de-combat-de-6e-generation
 - **L’accord signé par la France et les Émirats arabes unis sur le Rafale F5 se concentrera sur le moteur T-REX et les capteurs** — Opex360 / Zone Militaire (2026-11-23 16:05 UTC) — https://www.opex360.com/2026/11/23/laccord-signe-par-la-france-et-les-emirats-arabes-unis-sur-le-rafale-f5-se-concentrera-sur-le-moteur-t-rex-et-les-capteurs
 - **Les forces ukrainiennes ont coulé une corvette russe dans le port de Benghazi, en Libye** — Opex360 / Zone Militaire (2026-11-23 11:55 UTC) — https://www.opex360.com/2026/11/23/les-forces-ukrainiennes-ont-coule-une-corvette-russe-dans-le-port-de-benghazi-en-libye
-- **La Pologne confirme son intérêt pour l’hélicoptère de transport lourd américain CH-47 Chinook** — Opex360 / Zone Militaire (2026-11-22 12:32 UTC) — https://www.opex360.com/2026/11/22/la-pologne-confirme-son-interet-pour-lhelicoptere-de-transport-lourd-americain-ch-47-chinook
-- **L’armée de l’Air & de l’Espace teste à la capacité du Rafale à être mis en œuvre depuis une autoroute** — Opex360 / Zone Militaire (2026-11-22 11:43 UTC) — https://www.opex360.com/2026/11/22/larmee-de-lair-de-lespace-teste-a-la-capacite-du-rafale-a-etre-mis-en-oeuvre-depuis-une-autoroute
 
 ## 4. Économie française et social
 - **Lessive, savon : les éco-recharges sont-elles vraiment un bon plan ?** — franceinfo (2026-11-30 21:47 UTC) — https://www.franceinfo.fr/economie/lessive-savon-les-eco-recharges-sont-elles-vraiment-un-bon-plan_8307576.html#xtor=RSS-3-%5Beconomie%5D
@@ -1224,4 +1222,4 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 
 ---
 
-Total d'entrées sur la période : 1171.
+Total d'entrées sur la période : 1169.

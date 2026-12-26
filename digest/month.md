@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-26 01:46 UTC
+# Digest RSS mensuel — généré le 2026-12-26 05:58 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -969,12 +969,6 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **Corse-du-Sud : Dominique Poggioli reconduit pour quatre ans à la tête de l'Éducation nationale** — Café pédagogique (via Google Actualités) (2026-11-23 07:36 UTC) — https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVFFuS3lUVmtxdW1ZQlVSY2Z2WTk3cFd3OHlmQnhLaHVBeHNBbWxRZWJuckx6ellCTkVOUUZYYnZwR2JTSGhTdmE1M0l0dVZBZTI0VVp3aE1jX1BWclVRNFkxVmJfZmJwZHBpRVdIeDljX2NuazA5VUVXcHlfTXNfaW10M3ZEeUs1ZDFnOVlrWmdXM2dSVW5QZnA3aTFsZW5JcmFmRWU4b0FTU3FsclZBbHN1QUNCMTVtclh1SUZ2RVNNTElvT2pGUU5BcEd4OFJF?oc=5
 - **Élections lycéennes : le ministère divise par deux les délais électoraux** — Café pédagogique (via Google Actualités) (2026-11-23 06:29 UTC) — https://news.google.com/rss/articles/CBMitAFBVV95cUxPZUZrbkdaU0ZybDFCTTBsaDlSVzRicUZCZU9UXzI3aGxycXFzNldzSmh0U25Rd3pCcThVbFh6cXhPX1RSdnZsZkJJcFI2cVlXRWtLaG9LVmR4NXVKOFVDeXZSc2loRUJDVVNyalFpMU1OQkFfdmZZUGkzNjBITnhiWmI5ZmJGLU45WG5Tc0FRV2g4dU52YnFqWHB1NjlQdDBhRmN0Z3dTUGZRQUV5d3pVMDBIbDY?oc=5
 - **Un nouvel Odysseum** — Café pédagogique (via Google Actualités) (2026-11-23 06:00 UTC) — https://news.google.com/rss/articles/CBMib0FVX3lxTE1POU8tMkw3QnpOZXJnSnF2VkktY1pCT3U1b1EzMVFGek82cks1d0laMlpDby1Ha2VyU290ZTAtZzBGSHR5SzhhQjFZbC0zSjJEd2dVXzV3VUtjUU1GdUdrSjRheUxLcHp4S09qdTA1cw?oc=5
-- **Mobilisation lycéenne : les accusations de « complicité » visant les enseignants sans preuves ?** — Café pédagogique (via Google Actualités) (2026-11-23 05:54 UTC) — https://news.google.com/rss/articles/CBMiywFBVV95cUxONXpJNnhZb3Azb2ktOS1WVWRDQll4YTgxempIMERDVVpiY3VxUnNFa0tYMWZQU05Xd216Qi1VUGdKQmljOXB5UFpraVpaNXNhMHdsVnBSeWJQNTRBVk1MVjlCSS0ybS0wV2FKc0Y4dFN4MkdqVGNVVF9hV2VJalBDbWQ3ZnB5UkUzSy1qcjJ3VGx5UU1zUGx6NUI3eHg5Uy05em1oR1pPVFc2WmI4ZmhZTFBUNnJXY3E5UWFPbGFua1YtYXVDRG5vdUtEMA?oc=5
-- **Saisie de trombinoscopes : et ça continue encore et encore** — Café pédagogique (via Google Actualités) (2026-11-23 05:13 UTC) — https://news.google.com/rss/articles/CBMiogFBVV95cUxOLXc2YXVtOFdiS3pFSS1Hc0JkaHBlcXhyUUZfekhQVlFITVJHLTBiWmJqMklPNDgzNjIyUHRuWHU4VTVYalVJRERfUmY2ZW1zVTBLc01uTTlacmFrX0JJNjlNVjNVbmdhdFJsM2FtTkJ1ekJfZTNTbkVMLXExR2ExNy1lS2JNTGROYTN1bW9aWDA2NDFrSEJQelZpRVFhWnYzUUE?oc=5
-- **Conseils de discipline : le DASEN à la place du chef d’établissement** — Café pédagogique (via Google Actualités) (2026-11-23 04:59 UTC) — https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1g0TXVHdms3YWo1MloxS1pYcS1yem1LWDNpeFZQX2lGUkJ6ZUFQN29TOXFsc0NlZkhiQ2xvVXR3dnVTdWwxWnpyOU51bDBYMi1RM0ZiVFFvVnNTNEJkUjF1YnVNQ2VuUVZXWGpodG5wM3ViLUxEWkY5MlhwRlprd3laZGZoVTRvV3dJeFp0TWJRTW9UUkp4X3NXNTdZWWhBb1ZuRGJMMEQyOEkwUkE?oc=5
-- **EVARS : pour en finir avec la fabrique des « petits mâles »** — Café pédagogique (via Google Actualités) (2026-11-23 04:59 UTC) — https://news.google.com/rss/articles/CBMingFBVV95cUxQdXdCaEE5ajB0NW83Q2JWZjVjOUFMOUZ1am0wRXhBd21jSk4xemp4LXZ1d1FRR3djLTZiX2t1M0pua0RtMW5pa1pZMmE3ZklVa3Fqd0VSRkJrWjRTaEpnaWtqNmxwYWRjMlpZMEZFZWhMV0lEams0ejZDTWdmUS1ZRkxxeTVYNzJYZEhBYU1Md0tXN19tSXRuWnJ4UDlqUQ?oc=5
-- **La magie des fêtes dans 52 monuments** — Café pédagogique (via Google Actualités) (2026-11-23 04:56 UTC) — https://news.google.com/rss/articles/CBMihwFBVV95cUxPQWVlb3o2X1Q1YnZhbnczUVNPSWgxT2dHblNwbzNkV2h3X2YxeHBzZG96czBCYVZSUDZoa1doamFNQVFiVHlKbVI0dWE4aEpXaVAtUlJZQ2RoV3FWM1lDRVZfTG54U2xvd0R0ODZFRXFEUHd1VGNtZlJ6eVJ4Mjl6a0diM1JCVTQ?oc=5
-- **Mobilisation lycéenne : les lycéens sont aussi des enfants** — Café pédagogique (via Google Actualités) (2026-11-23 04:54 UTC) — https://news.google.com/rss/articles/CBMiogFBVV95cUxOeEJkSGY2MzBqNXFMQWpKdG9nX0dmLXczRlk3MFg5cDdkVE12bG5ESHZuY1BmaDlGQWM1ckxaQXdPa25RbzlJVXNmRjdNbTFhQ21UOGVJYk5oSWQzM2otMTRWQXcyYUZ0SGdBRDJZWHRQUnJTZVBKbGxWNGRrSmRSeVJmMWVIaEo5ZXpWRFdubENwdVIyQVJBdVlad25ubVE4WHc?oc=5
 
 ## 17. Société et migrations
 - **« Nicolas Sarkozy a joué un rôle déterminant dans la constitution de l’association de malfaiteurs » : ce que contient l’arrêt du procès en appel** — Le Monde (2026-11-30 21:17 UTC) — https://www.lemonde.fr/societe/article/2026/11/30/ce-que-contient-l-arret-du-proces-en-appel-de-l-affaire-libyenne-nicolas-sarkozy-a-joue-un-role-determinant-dans-la-constitution-de-l-association-de-malfaiteurs_6816691_3224.html
@@ -1222,4 +1216,4 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 
 ---
 
-Total d'entrées sur la période : 1169.
+Total d'entrées sur la période : 1163.

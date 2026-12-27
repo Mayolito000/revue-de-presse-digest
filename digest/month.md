@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-27 05:50 UTC
+# Digest RSS mensuel — généré le 2026-12-27 10:44 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -957,7 +957,6 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **Violences sexistes et racistes : deux professeures lanceuses d’alerte mutées d’office** — Café pédagogique (via Google Actualités) (2026-11-25 05:06 UTC) — https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOTlsRGpoMlkweGRlYjJ3MXNmMUVhUzlweG5qNUhlcl9GSnk1c3hQajNZUUtBWm51YUM0cXp4OWZNV2VqMnMxSkpLd0xaU05JelFnM2lPOEk1UzFyU0lLdGUweVFaWTBjdjRaNHhGbk5DZHY0cjRWbEJ0QXdXVTFYd2NMQjNkSklxLTRGZWYyRl94a2oyNVdhU0NBWW8xSEFJeWE4UGY5YWRva2lRb0cxdy1MMDhkMkdtRkdkMEF1Mzl2MmM?oc=5
 - **Créer 250 000 places dans les enseignements supérieurs ?** — Café pédagogique (via Google Actualités) (2026-11-25 05:06 UTC) — https://news.google.com/rss/articles/CBMinwFBVV95cUxNSDJQdGV6NnlNLU85TVRlYVVqbnRuRjdIQ3RTV2hrR0twQUpWT0VhYlJyQ2EwcUFCYW9hemFOOEhVNXA2RHJraFFiNUo1T1ZVNmluMG9OZ2ZJM1lxa3VVa3M4UnZDZ3dQQ2hkWk9Oc0R5eEdEX0xmU1Z0WEROX3VBN0FIMThJSENwemU2eTVBd2F3MTM2dkdCR2VsN3owN1k?oc=5
 - **« Tu les laisses aller aux toilettes pendant la classe ? »** — Café pédagogique (via Google Actualités) (2026-11-25 04:34 UTC) — https://news.google.com/rss/articles/CBMinAFBVV95cUxPNWhlTGR5R19UbnUxYko4bWhkeEFUM2ctVUNNYlRZMURabHRnREVMY0dXWFlETXZPNjhLZWZRVnAzSno5TFoyZHg2ZlFPSjg5eEdxNnlSbnhuTEhUX3BUcTBSYW1qclNMRC1kLWdqbkluT3ZvcmtBWlJIVDVFNVpoOUlQWjMyUm1rUXRBMVI2bFlDMUZnWks0RzRwUkc?oc=5
-- **Découvrez le programme du salon Educatech Expo 2026 à Paris** — Café pédagogique (via Google Actualités) (2026-11-24 08:00 UTC) — https://news.google.com/rss/articles/CBMiggFBVV95cUxQdWFHalVFWGEwOEQxTnVHTlRiaU1hcEZVOTg3YUVpZE1BLXNiYXZlUlRHZEZKRGFscDhlRHJDS2ctbXprcGEzY0I0WFNiUFZSRUhrNWd5U2R4eWhtX3JUWVp2MWJORTFjRy0xaG5tNHlDNmZzdG5oeVJ3UnctclhnNXNn?oc=5
 
 ## 17. Société et migrations
 - **« Nicolas Sarkozy a joué un rôle déterminant dans la constitution de l’association de malfaiteurs » : ce que contient l’arrêt du procès en appel** — Le Monde (2026-11-30 21:17 UTC) — https://www.lemonde.fr/societe/article/2026/11/30/ce-que-contient-l-arret-du-proces-en-appel-de-l-affaire-libyenne-nicolas-sarkozy-a-joue-un-role-determinant-dans-la-constitution-de-l-association-de-malfaiteurs_6816691_3224.html
@@ -1027,8 +1026,6 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 - **Kinahan Cartel-Linked Pilot Flew Cocaine From South America to Australia in Hobby Plane, Police Say** — Bellingcat (2026-11-28 15:04 UTC) — https://www.bellingcat.com/news/2026/11/28/kinahan-cartel-linked-pilot-flew-cocaine-from-south-america-to-australia-in-hobby-plane-police-say
 - **Aux Quatre colonnes, les médias d’extrême droite sèment le trouble** — La Revue des médias (INA) (via Google Actualités) (2026-11-27 06:00 UTC) — https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRGtQRWRWZ2x1YTNtNnhnSHBLS2dva1NBVWd1MTVfdnM4V0Q5TFFTQmdiU05PRk5wYWNCamxnemFZSEdMQ0NPRTBUOTlsaW52b2xwSFpzYkNsenJ2S3lFWUhKMGgycWRYRV8zVVhPS1FqdlIybmNpekRpc0RSXzVVZzZzN3lYUlg4MGlwZ0tRTUZZXzVQekdWUkZjMFNSNzRvY1d5Zk5VTGVVQQ?oc=5
 - **« Tu pars du principe que rien n’est secret » : quatre correspondants français racontent leur quotidien en Russie** — La Revue des médias (INA) (via Google Actualités) (2026-11-26 16:00 UTC) — https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHdxRnNVNW96ZzMwM2ZHMmw3TmRLWTFWOVFwWl9lLVZEY1d5THdldXZjdW9oX0lBVEFydEt6N0JmSHJXZ0lEbnczRmk2OVByUHB0TlVPNXkySkhiUmZMdDRvSnN2R25BejhMcFdUZC1uME5lVDBUREQ0Xzgxc3RDYUhaNkE5cWxkVmV3YmpvYVMza3JtejFYSzRR?oc=5
-- **Avant la présidentielle, des journalistes s’outillent pour faire face aux ingérences étrangères** — La Revue des médias (INA) (via Google Actualités) (2026-11-24 09:56 UTC) — https://news.google.com/rss/articles/CBMisAFBVV95cUxQOXZaT1NodHl1T20xR1NFdG9uWFc2UXZJajFVYVlIT3FCWmVkWE9MWWh6andJNVM4VmJrNVVMN1VscnRDaGtwQnp2WS1SUURPWVo5YnNDeWlqVGZPUnpqaVVUekhBUllFY1hiMXdsUC1hdm5HOUF4MDNZc2w3b0t3bVZWaEVKandPWGF6alNKX1hmM0haMGY5Vk9TTHlBSGVPTFJuSFdhQnJxb0hqLUpQSQ?oc=5
-- **Avant la présidentielle, des journalistes s’outillent pour faire face aux ingérences étrangères** — La Revue des médias (INA) (via Google Actualités) (2026-11-24 09:56 UTC) — https://news.google.com/rss/articles/CBMirwFBVV95cUxOd3RoVk9nZENGUV9oUEh6LWZCQmEyM3MxLUI2aFNSWkk2eXhHOXpzX242ZlViV1FBaS1jenZubTR3SGY4TnRmRXJFTzZ4cEdHTXRwMndkekJTejlZbEFPeDZOZGFUaEJpeUxZM0RmTi1YZEc1ZGk2MUdHejNkSzR4WXJYMFplUkVoYk5aNjA3TFdJV1U3a2lqUmFrR0M5RWp1aGphM1J1NEpkanBEWVZV?oc=5
 
 ## 21. Culture
 - **François Boucq, auteur de BD : « New York, ville de convulsions, a fini par devenir notre univers »** — Le Monde (2026-11-30 18:00 UTC) — https://www.lemonde.fr/livres/article/2026/11/30/francois-boucq-auteur-de-bd-new-york-ville-de-convulsions-a-fini-par-devenir-notre-univers_6816675_3260.html
@@ -1203,4 +1200,4 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 
 ---
 
-Total d'entrées sur la période : 1150.
+Total d'entrées sur la période : 1147.

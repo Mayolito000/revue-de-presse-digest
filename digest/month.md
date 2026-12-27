@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-27 01:01 UTC
+# Digest RSS mensuel — généré le 2026-12-27 05:50 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -958,8 +958,6 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **Créer 250 000 places dans les enseignements supérieurs ?** — Café pédagogique (via Google Actualités) (2026-11-25 05:06 UTC) — https://news.google.com/rss/articles/CBMinwFBVV95cUxNSDJQdGV6NnlNLU85TVRlYVVqbnRuRjdIQ3RTV2hrR0twQUpWT0VhYlJyQ2EwcUFCYW9hemFOOEhVNXA2RHJraFFiNUo1T1ZVNmluMG9OZ2ZJM1lxa3VVa3M4UnZDZ3dQQ2hkWk9Oc0R5eEdEX0xmU1Z0WEROX3VBN0FIMThJSENwemU2eTVBd2F3MTM2dkdCR2VsN3owN1k?oc=5
 - **« Tu les laisses aller aux toilettes pendant la classe ? »** — Café pédagogique (via Google Actualités) (2026-11-25 04:34 UTC) — https://news.google.com/rss/articles/CBMinAFBVV95cUxPNWhlTGR5R19UbnUxYko4bWhkeEFUM2ctVUNNYlRZMURabHRnREVMY0dXWFlETXZPNjhLZWZRVnAzSno5TFoyZHg2ZlFPSjg5eEdxNnlSbnhuTEhUX3BUcTBSYW1qclNMRC1kLWdqbkluT3ZvcmtBWlJIVDVFNVpoOUlQWjMyUm1rUXRBMVI2bFlDMUZnWks0RzRwUkc?oc=5
 - **Découvrez le programme du salon Educatech Expo 2026 à Paris** — Café pédagogique (via Google Actualités) (2026-11-24 08:00 UTC) — https://news.google.com/rss/articles/CBMiggFBVV95cUxQdWFHalVFWGEwOEQxTnVHTlRiaU1hcEZVOTg3YUVpZE1BLXNiYXZlUlRHZEZKRGFscDhlRHJDS2ctbXprcGEzY0I0WFNiUFZSRUhrNWd5U2R4eWhtX3JUWVp2MWJORTFjRy0xaG5tNHlDNmZzdG5oeVJ3UnctclhnNXNn?oc=5
-- **Pierre Merle : Il faut repenser conjointement l’organisation du lycée et de Parcoursup** — Café pédagogique (via Google Actualités) (2026-11-24 04:48 UTC) — https://news.google.com/rss/articles/CBMixgFBVV95cUxOeXN4blhya1I3M3JLblhFOG9xVDRDSU1SXy1Ld1VFRUtFa2Jra1lhU0NQWmlrelR6Zkw5ekR4TktZejJJRlVTUmx0Q0lScEkzaGkzazExSXhWN1duVWVZM25FaHJ5OXJhUnF3MUtlRGo2S0ZMS3dfbHNSZjZ2WEFUWDR1VW42dFpNSXFzNlVoMEFqY1g3M2pMTGdrUW9FYVdXTFZJY0VmYzVWQ1d2eC11TE92M0dmRGRhRHlidTYwNV80VjNXNWc?oc=5
-- **Présidentielle : le Cnal interpelle les candidats sur l’École publique** — Café pédagogique (via Google Actualités) (2026-11-24 04:35 UTC) — https://news.google.com/rss/articles/CBMisAFBVV95cUxPc3U0NHZvNjlPeWRhLWdpZWVRQTFyZm9lWXB3cXdHcHVfU2xTSk9sNkctX0pIZFhGLW5mbkhYZTNzOTFCSzA1ZWtlREo5c0daNHFoZ0JxR1B3dDZCSmJJMHNWUnVjRlZjalAydzQ5Qk1RRHZValVHTDk5N0tJODJOSnZPM0VxY2doNUpPZUZ6cy04dmVOalFEMm1NX3lxbzFySTRGN1VmNmFzR24yeE9lZQ?oc=5
 
 ## 17. Société et migrations
 - **« Nicolas Sarkozy a joué un rôle déterminant dans la constitution de l’association de malfaiteurs » : ce que contient l’arrêt du procès en appel** — Le Monde (2026-11-30 21:17 UTC) — https://www.lemonde.fr/societe/article/2026/11/30/ce-que-contient-l-arret-du-proces-en-appel-de-l-affaire-libyenne-nicolas-sarkozy-a-joue-un-role-determinant-dans-la-constitution-de-l-association-de-malfaiteurs_6816691_3224.html
@@ -1205,4 +1203,4 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 
 ---
 
-Total d'entrées sur la période : 1152.
+Total d'entrées sur la période : 1150.

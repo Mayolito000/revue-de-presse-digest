@@ -62,6 +62,10 @@ MAX_ITEMS_PAR_FLUX = 20
 
 MAX_ITEMS_PAR_RUBRIQUE = 25      # plafond quotidien, par rubrique
 MAX_ITEMS_UNE = 40               # plafond quotidien, rubrique 0 (recoupement de la Une)
+# Plafonds quotidiens propres à une rubrique. Sport : plusieurs médias couvrent
+# le même fait, et c'est voulu (la revue cherche une deuxième source pour le
+# cyclisme), donc il faut plus de place qu'ailleurs.
+PLAFONDS_SPECIFIQUES = {22: 40}
 
 MAX_ITEMS_PAR_RUBRIQUE_SEMAINE = 40
 MAX_ITEMS_UNE_SEMAINE = 60
@@ -269,6 +273,7 @@ RUBRIQUES = [
     ]),
     (18, "Transports et villes", [
         ("Google Actualités", google_news(f"{site_or(DOMAINES_FRANCE)} (SNCF OR RATP OR transports OR urbanisme OR grève des transports OR autoroutes OR aéroports)")),
+        ("Transition Vélo", "https://www.transitionvelo.com/feed/"),
     ]),
     (19, "Île-de-France et Paris", [
         ("Le Parisien", "https://feeds.leparisien.fr/leparisien/rss"),
@@ -286,7 +291,15 @@ RUBRIQUES = [
     ]),
     (22, "Sport (attention au cyclisme)", [
         ("L'Équipe", "https://www.lequipe.fr/rss/actu_rss.xml"),
-        ("L'Équipe Cyclisme", "https://www.lequipe.fr/rss/actu_rss_Cyclisme.xml"),
+        # Flux cyclisme directs, sans Google Actualités, qui refuse une partie
+        # des requêtes (erreur 429) : un seul média ne suffit pas pour recouper.
+        ("L'Équipe Cyclisme", "https://dwh.lequipe.fr/api/edito/rss?path=/Cyclisme/"),
+        ("RMC Sport Cyclisme", "https://rmcsport.bfmtv.com/rss/cyclisme/"),
+        ("Le Figaro Cyclisme", "https://www.lefigaro.fr/rss/figaro_cyclisme.xml"),
+        ("franceinfo Cyclisme", "https://www.francetvinfo.fr/sports/cyclisme.rss"),
+        ("Le Monde Cyclisme", "https://www.lemonde.fr/cyclisme/rss_full.xml"),
+        ("Cyclingnews", "https://www.cyclingnews.com/feeds.xml"),
+        ("Escape Collective", "https://escapecollective.com/rss/"),
         gsite("Cyclism'Actu", "cyclismactu.net"),
     ]),
     (23, "Analyse de fond et investigation (toutes rubriques)", [
@@ -559,7 +572,7 @@ def main():
         # Plus récent d'abord ; une entrée sans date connue est traitée comme
         # la plus récente (comportement historique, pour ne pas la perdre).
         pool.sort(key=lambda it: it["dt"] or now, reverse=True)
-        plafond_archive = MAX_ITEMS_UNE if num == 0 else MAX_ITEMS_PAR_RUBRIQUE
+        plafond_archive = MAX_ITEMS_UNE if num == 0 else PLAFONDS_SPECIFIQUES.get(num, MAX_ITEMS_PAR_RUBRIQUE)
         pool = pool[:plafond_archive]
 
         # Sous-ensemble des dernières 24h (+ dates inconnues) pour le digest

@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-28 01:42 UTC
+# Digest RSS mensuel — généré le 2026-12-28 06:43 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -900,7 +900,6 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **Harcèlement, agressions, viols… Trois pharmaciennes sur dix se disent victimes de violences sexistes et sexuelles** — franceinfo (2026-11-25 08:44 UTC) — https://www.franceinfo.fr/societe/harcelement-sexuel/harcelement-agressions-viols-30-des-pharmaciennes-se-disent-victimes-de-violences-sexistes-et-sexuelles_8298648.html#xtor=RSS-3-%5Bsante%5D
 - **Les dermatologues préfèrent-ils le botox aux actes médicaux ?** — franceinfo (2026-11-25 08:37 UTC) — https://www.franceinfo.fr/sante/les-dermatologues-preferent-ils-le-botox-aux-actes-medicaux_8298357.html#xtor=RSS-3-%5Bsante%5D
 - **Jeux d'argent et casinos en ligne : des scientifiques victimes d'usurpation d'identité pour attirer de nouveaux joueurs** — franceinfo (2026-11-25 08:27 UTC) — https://www.franceinfo.fr/replay-radio/le-monde-et-vous/jeux-d-argent-et-casinos-en-ligne-des-scientifiques-victimes-d-usurpation-d-identite-pour-attirer-de-nouveaux-joueurs_8277149.html#xtor=RSS-3-%5Bsante%5D
-- **Le groupe pharmaceutique Sanofi s'apprête à réaliser la plus grosse acquisition de son histoire** — franceinfo (2026-11-25 06:27 UTC) — https://www.franceinfo.fr/replay-radio/le-brief-eco/le-groupe-pharmaceutique-sanofi-s-apprete-a-realiser-la-plus-grosse-acquisition-de-son-histoire_8277128.html#xtor=RSS-3-%5Bsante%5D
 
 ## 16. Éducation et enseignement supérieur
 - **Concours général : en français, l’excellence, c’est l’innovation ?** — Café pédagogique (via Google Actualités) (2026-11-30 08:00 UTC) — https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1NWLWEyeXlPV0RqbFYyMDJkbzh0LXA3TTVWWmpvbHJYREQzZG44U2lkbE9FcDdyaXcxcjdTY0hCQkNqenB1eXhCaV9zeVI4QnNXOG5jRHE3SmcyQ19XejFmVlBybGhMdHRoSVJzV1NtVlpWcHdzdTVYU3lyQjM0Qml6TFJXdjlLV2dfSmhocnRMeDYzWlNxaHExaGpwSGdkMEg0?oc=5
@@ -939,11 +938,6 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **UdPPC : « Nos collègues ont besoin de continuité »** — Café pédagogique (via Google Actualités) (2026-11-26 04:31 UTC) — https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFdKYWFTMnRRVjVXcmJhZS12Z0ViZ1hmRzZvWGx6bUlhZnJwMm1nVE12bW11UGZiR0oyMlJoZHhlbVp4MkNrQklwQk0tcElBNEZqUFdQYTNaSU5VdEdDcmEybS1ad2I5aTF3dWpXX2dPdVF4STFBZ2FjN0NVRE0xOHgwRFQ1Q09zMTYwRTRpY1Fqdw?oc=5
 - **La Grande Lessive 2027 hisse haut l’Ecole** — Café pédagogique (via Google Actualités) (2026-11-26 04:30 UTC) — https://news.google.com/rss/articles/CBMijAFBVV95cUxNTy1pMmtNUkpoOHE4N2tmXzdrYURWZUNzaktCYy13STRRdjVqRUlrR2Jzei1sTmlGa1VZM0NyOFhqVE92b3UyNlVMd3p4OGVNUFVVRWpkRmpNS0FSMGQ2U3FncXZfQjhPYXRjTzUxa2hKRmFQeEI5SHpCQWRfQWV2bjVGLUJHUVYzRzBIMg?oc=5
 - **Pour une règle d’or budgétaire patrimoniale** — l'Opinion (via Google Actualités) (2026-11-25 15:47 UTC) — https://news.google.com/rss/articles/CBMigAFBVV95cUxQajRYMmJiY0NwUzFiVk9kOHZVU3pKRE9LbUtkbnVRWTFDOU1UX2UxVEJMRzRRQlZJVThzSWY4NnlXTE9YQ0ZwSi1RbEoweWtiUUNMdzkwS3lhYkdSalJtYmU2STVPNnVOeU05cUw3QVpkanFsWl9JVnA0MkNYOVZQNw?oc=5
-- **Lycée : les doublements en hausse à la rentrée 2026** — Café pédagogique (via Google Actualités) (2026-11-25 06:27 UTC) — https://news.google.com/rss/articles/CBMimAFBVV95cUxOZnpTTnBmbS1TTHRDQXBQMG4tdUpHdWZVQV8xeW5CdEFpN1pnQTdaaUI3LUdVdHAzNUtTQXFkWGhnZWZPWWNMdUp5RTBTUzFhSDhLQldSLUxtQlpyc1pRQnFnUjE0QlZxN3FzLWZ6clJkcUxmREdCYUh6cUEyRldxZ1FCSC1ESXpYUW56MDZFcjhrQ0xPSlNwUg?oc=5
-- **Cinéma : « Congo Boy » de Rafiki Fariala** — Café pédagogique (via Google Actualités) (2026-11-25 05:41 UTC) — https://news.google.com/rss/articles/CBMihAFBVV95cUxPV3VMRHMwVVphVlZURGUybWw3RnZPR2I0WEVSWUlkMkpzQzRSYTFjdmwwbUsxQ2pnRGdhT1RpRXFsTk9MdGFGbHZsTm9OWW9xemZVX0g1eUluSXU3UkpWa01qNGtEVTR0MGJtQWNuekxOcUNuRVhSclNHUU9FbmFNQmwzekw?oc=5
-- **Violences sexistes et racistes : deux professeures lanceuses d’alerte mutées d’office** — Café pédagogique (via Google Actualités) (2026-11-25 05:06 UTC) — https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOTlsRGpoMlkweGRlYjJ3MXNmMUVhUzlweG5qNUhlcl9GSnk1c3hQajNZUUtBWm51YUM0cXp4OWZNV2VqMnMxSkpLd0xaU05JelFnM2lPOEk1UzFyU0lLdGUweVFaWTBjdjRaNHhGbk5DZHY0cjRWbEJ0QXdXVTFYd2NMQjNkSklxLTRGZWYyRl94a2oyNVdhU0NBWW8xSEFJeWE4UGY5YWRva2lRb0cxdy1MMDhkMkdtRkdkMEF1Mzl2MmM?oc=5
-- **Créer 250 000 places dans les enseignements supérieurs ?** — Café pédagogique (via Google Actualités) (2026-11-25 05:06 UTC) — https://news.google.com/rss/articles/CBMinwFBVV95cUxNSDJQdGV6NnlNLU85TVRlYVVqbnRuRjdIQ3RTV2hrR0twQUpWT0VhYlJyQ2EwcUFCYW9hemFOOEhVNXA2RHJraFFiNUo1T1ZVNmluMG9OZ2ZJM1lxa3VVa3M4UnZDZ3dQQ2hkWk9Oc0R5eEdEX0xmU1Z0WEROX3VBN0FIMThJSENwemU2eTVBd2F3MTM2dkdCR2VsN3owN1k?oc=5
-- **« Tu les laisses aller aux toilettes pendant la classe ? »** — Café pédagogique (via Google Actualités) (2026-11-25 04:34 UTC) — https://news.google.com/rss/articles/CBMinAFBVV95cUxPNWhlTGR5R19UbnUxYko4bWhkeEFUM2ctVUNNYlRZMURabHRnREVMY0dXWFlETXZPNjhLZWZRVnAzSno5TFoyZHg2ZlFPSjg5eEdxNnlSbnhuTEhUX3BUcTBSYW1qclNMRC1kLWdqbkluT3ZvcmtBWlJIVDVFNVpoOUlQWjMyUm1rUXRBMVI2bFlDMUZnWks0RzRwUkc?oc=5
 
 ## 17. Société et migrations
 - **« Nicolas Sarkozy a joué un rôle déterminant dans la constitution de l’association de malfaiteurs » : ce que contient l’arrêt du procès en appel** — Le Monde (2026-11-30 21:17 UTC) — https://www.lemonde.fr/societe/article/2026/11/30/ce-que-contient-l-arret-du-proces-en-appel-de-l-affaire-libyenne-nicolas-sarkozy-a-joue-un-role-determinant-dans-la-constitution-de-l-association-de-malfaiteurs_6816691_3224.html
@@ -1185,4 +1179,4 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 
 ---
 
-Total d'entrées sur la période : 1132.
+Total d'entrées sur la période : 1126.

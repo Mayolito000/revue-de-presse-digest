@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2026-12-28 06:43 UTC
+# Digest RSS mensuel — généré le 2026-12-28 12:31 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-11-01 et le 2026-11-30 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -222,7 +222,6 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **L’Aviation royale canadienne mise sur le F-35 associé à des drones… et non sur le Gripen E/F** — Opex360 / Zone Militaire (2026-11-25 17:38 UTC) — https://www.opex360.com/2026/11/25/laviation-royale-canadienne-mise-sur-le-f-35-associe-a-des-drones-et-non-sur-le-gripen-e-f
 - **La France et les États-Unis ont de nouveau mené une opération conjointe de signalement stratégique dans l’espace** — Opex360 / Zone Militaire (2026-11-25 16:22 UTC) — https://www.opex360.com/2026/11/25/la-france-et-les-etats-unis-ont-de-nouveau-mene-une-operation-conjointe-de-signalement-strategique-dans-lespace
 - **Côme - Cesc Fabregas : "Lucas Da Cunha est un gars en or"** — MadeInFoot (via Google Actualités) (2026-11-25 12:55 UTC) — https://news.google.com/rss/articles/CBMisgFBVV95cUxOMV9BZUliWk4tdGlfTm5tLTR0QXltaUs5d29lVXNzTWwwd0dRNmJBdHZrbHR2RnRyNUtPY2tIel9QSHRXbVJ5b1F6bV9xRTYwNllRdk5GZGZkY1ZnenVsbTg2WWE3bllqeFF0UElYenYzSnFYbXpxV2VQOE5vRjVPMGFocWlDc0M0VW8zTmxEZVVUWUw1WENaaVlpSDk2aGJsSHd4LU90R2diTWhKM3hoam53?oc=5
-- **Une frégate française intercepte un importante cargaison de méthamphétamines près de l’atoll de Clipperton** — Opex360 / Zone Militaire (2026-11-25 12:01 UTC) — https://www.opex360.com/2026/11/25/une-fregate-francaise-intercepte-un-importante-cargaison-de-methamphetamines-pres-de-latoll-de-clipperton
 
 ## 4. Économie française et social
 - **Lessive, savon : les éco-recharges sont-elles vraiment un bon plan ?** — franceinfo (2026-11-30 21:47 UTC) — https://www.franceinfo.fr/economie/lessive-savon-les-eco-recharges-sont-elles-vraiment-un-bon-plan_8307576.html#xtor=RSS-3-%5Beconomie%5D
@@ -896,10 +895,6 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **L'Agence du médicament met en garde contre les conseils de l'IA qui "peuvent être dangereux" pour la santé des patients** — franceinfo (2026-11-25 21:22 UTC) — https://www.franceinfo.fr/sante/medicament/l-agence-du-medicament-met-en-garde-contre-les-conseils-de-l-ia-qui-peuvent-etre-dangereux-pour-la-sante-des-patients_8300325.html#xtor=RSS-3-%5Bsante%5D
 - **Rappel massif de pommes de terre toxiques** — franceinfo (2026-11-25 18:00 UTC) — https://www.franceinfo.fr/sante/alimentation/rappel-massif-de-pommes-de-terre-toxiques_8300070.html#xtor=RSS-3-%5Bsante%5D
 - **Ces dermatologues qui préfèrent le Botox** — franceinfo (2026-11-25 16:00 UTC) — https://www.franceinfo.fr/sante/ces-dermatologues-qui-preferent-le-botox_8299578.html#xtor=RSS-3-%5Bsante%5D
-- **Près d'un salarié sur deux travaille en étant malade : une pratique risquée, selon une représentante syndicale, alors que le mal-être au travail progresse** — franceinfo (2026-11-25 09:38 UTC) — https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/sante-au-travail/pres-d-un-salarie-sur-deux-travaille-en-etant-malade-une-pratique-risquee-selon-une-representante-syndicale-alors-que-le-mal-etre-au-travail-progresse_8299038.html#xtor=RSS-3-%5Bsante%5D
-- **Harcèlement, agressions, viols… Trois pharmaciennes sur dix se disent victimes de violences sexistes et sexuelles** — franceinfo (2026-11-25 08:44 UTC) — https://www.franceinfo.fr/societe/harcelement-sexuel/harcelement-agressions-viols-30-des-pharmaciennes-se-disent-victimes-de-violences-sexistes-et-sexuelles_8298648.html#xtor=RSS-3-%5Bsante%5D
-- **Les dermatologues préfèrent-ils le botox aux actes médicaux ?** — franceinfo (2026-11-25 08:37 UTC) — https://www.franceinfo.fr/sante/les-dermatologues-preferent-ils-le-botox-aux-actes-medicaux_8298357.html#xtor=RSS-3-%5Bsante%5D
-- **Jeux d'argent et casinos en ligne : des scientifiques victimes d'usurpation d'identité pour attirer de nouveaux joueurs** — franceinfo (2026-11-25 08:27 UTC) — https://www.franceinfo.fr/replay-radio/le-monde-et-vous/jeux-d-argent-et-casinos-en-ligne-des-scientifiques-victimes-d-usurpation-d-identite-pour-attirer-de-nouveaux-joueurs_8277149.html#xtor=RSS-3-%5Bsante%5D
 
 ## 16. Éducation et enseignement supérieur
 - **Concours général : en français, l’excellence, c’est l’innovation ?** — Café pédagogique (via Google Actualités) (2026-11-30 08:00 UTC) — https://news.google.com/rss/articles/CBMiowFBVV95cUxPV1NWLWEyeXlPV0RqbFYyMDJkbzh0LXA3TTVWWmpvbHJYREQzZG44U2lkbE9FcDdyaXcxcjdTY0hCQkNqenB1eXhCaV9zeVI4QnNXOG5jRHE3SmcyQ19XejFmVlBybGhMdHRoSVJzV1NtVlpWcHdzdTVYU3lyQjM0Qml6TFJXdjlLV2dfSmhocnRMeDYzWlNxaHExaGpwSGdkMEg0?oc=5
@@ -1170,13 +1165,7 @@ _Rien de retenu par les flux pour cette rubrique sur la période._
 - **De la promesse de rédemption au complotisme : les ressorts de la gouvernance autoritaire de Kaïs Saïed en Tunisie** — The Conversation France (2026-11-25 16:16 UTC) — https://theconversation.com/de-la-promesse-de-redemption-au-complotisme-les-ressorts-de-la-gouvernance-autoritaire-de-ka-s-sa-ed-en-tunisie-295695
 - **Pourquoi certains pays réussissent-ils mieux leur transition énergétique que d’autres ?** — The Conversation France (2026-11-25 16:13 UTC) — https://theconversation.com/pourquoi-certains-pays-reussissent-ils-mieux-leur-transition-energetique-que-dautres-294223
 - **Qui était Bérénice, antique souveraine juive à la réputation sulfureuse ?** — The Conversation France (2026-11-25 16:12 UTC) — https://theconversation.com/qui-etait-berenice-antique-souveraine-juive-a-la-reputation-sulfureuse-297433
-- **Quiz - De la Chine antique au scandale Jensen Huang, une petite histoire du « piège amoureux »** — The Conversation France (2026-11-25 11:38 UTC) — https://theconversation.com/quiz-de-la-chine-antique-au-scandale-jensen-huang-une-petite-histoire-du-piege-amoureux-297551
-- **Violences en manifestation : comment le maintien de l’ordre peut prévenir ou attiser l’escalade, selon un physicien des foules** — The Conversation France (2026-11-25 10:53 UTC) — https://theconversation.com/violences-en-manifestation-comment-le-maintien-de-lordre-peut-prevenir-ou-attiser-lescalade-selon-un-physicien-des-foules-297343
-- **Repenser la croissance des data centers** — The Conversation France (2026-11-25 10:52 UTC) — https://theconversation.com/repenser-la-croissance-des-data-centers-296343
-- **Le voyageur clandestin : à la découverte de cette bactérie qui circule dans les réseaux de gaz** — The Conversation France (2026-11-25 10:52 UTC) — https://theconversation.com/le-voyageur-clandestin-a-la-decouverte-de-cette-bacterie-qui-circule-dans-les-reseaux-de-gaz-296325
-- **Replay - La dette publique, faut-il en avoir peur ?** — The Conversation France (2026-11-25 10:11 UTC) — https://theconversation.com/replay-la-dette-publique-faut-il-en-avoir-peur-297547
-- **Retour de Jensen Huang chez Nvidia : un précédent qui pourrait s’avérer désastreux pour les conseils d’administration** — The Conversation France (2026-11-25 08:46 UTC) — https://theconversation.com/retour-de-jensen-huang-chez-nvidia-un-precedent-qui-pourrait-saverer-desastreux-pour-les-conseils-dadministration-297454
 
 ---
 
-Total d'entrées sur la période : 1126.
+Total d'entrées sur la période : 1115.

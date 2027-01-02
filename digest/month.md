@@ -1,4 +1,4 @@
-# Digest RSS mensuel — généré le 2027-01-02 02:13 UTC
+# Digest RSS mensuel — généré le 2027-01-02 06:29 UTC
 
 Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se situe entre le 2026-12-01 et le 2026-12-31 (mois civil écoulé le plus récent). Aucun tri éditorial n'a été fait.
 
@@ -484,6 +484,7 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **Moscow court fines journalist Leonid Parfenov for appearing on a Meduza podcast** — Meduza (English) (2026-12-30 19:46 UTC) — https://meduza.io/en/news/2026/12/30/moscow-court-fines-journalist-leonid-parfenov-for-appearing-on-a-meduza-podcast
 
 ## 8. Amériques
+- **Donald Trump signe une loi interdisant l’importation et la vente de voitures de plusieurs pays, dont la Chine, aux Etats-Unis pendant au moins quinze ans** — Le Monde.fr (via Google Actualités) (2026-12-31 14:37 UTC) — https://news.google.com/rss/articles/CBMiwgJBVV95cUxQS1pNTEpXSHJWbmJsU0NFNXVITEtSZ2hlNFg2YkN0dUtMREdCeGFMcUw2WEU3cFFYZkdnZ040TFQ0bjVJOUJCcWtKZEtBQ3I3SFQ3RVA3cGhDM1I4SXJtUEp6V083cHI1dVNfc1N4VkVsVzVYZkJsUjlEVE1mZHFYT0hLUXl0M2xHQXpCdldKZjdkMG5oQzhuNHVfcDd3ZXNJcFRMR3RfdlV4dTBzd1NWRkkyYVFDcF9JelEya3pBSWdBX3pFOElOR1ZhQ2VKM2VKQTh2QW51UUljTlFnbVlTUXlxNG9LWnFSSFZ3YWhTSkZwMXRvRTN6cGRkeUJrT19XRTFxN3hpVTYza1ZiYWtJOUhXaUFGNTNmU0RKTmJYeFRCQVc1eFgxNUFSSlpmY21yM1hxTzB0djBHOHpkdTQzTTZn?oc=5
 - **Happy New Year to all our readers!** — MercoPress (2026-12-31 04:30 UTC) — https://en.mercopress.com/2026/12/31/happy-new-year-to-all-our-readers?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss
 - **Rio de Janeiro prepares to welcome 2027 with millions on Copacabana beach** — MercoPress (2026-12-31 04:28 UTC) — https://en.mercopress.com/2026/12/31/rio-de-janeiro-prepares-to-welcome-2027-with-millions-on-copacabana-beach?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss
 - **Cuba : tout comprendre à l’attaque américaine** — Le Monde.fr (via Google Actualités) (2026-12-31 04:00 UTC) — https://news.google.com/rss/articles/CBMingFBVV95cUxQVVota1N4Mnlaa05WbjB1U0M2bW95RUNsM0wtZWtKS2E5djNLVG9hRHlvRm9hSzRIci12dF90SUozUVpxTTZfWjBjS3JMZzFsM00zUVcwbWxQblc4LXVpWFluamdPOTBJdzczcHBLRFRMc1JqNmFsNjdfYm5Xc3dyUElnZVJlc256UFpQcFdxeWRvejNZLWM4WTBObFRZZw?oc=5
@@ -538,7 +539,6 @@ Ce fichier regroupe, par rubrique, les entrées RSS archivées dont la date se s
 - **US activates air warning area between Key West and Havana for third night** — MercoPress (2026-12-28 04:30 UTC) — https://en.mercopress.com/2026/12/28/us-activates-air-warning-area-between-key-west-and-havana-for-third-night?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss
 - **US builds up military presence near Cuba as Trump speaks of 'liberating' the island** — MercoPress (2026-12-28 04:27 UTC) — https://en.mercopress.com/2026/12/28/us-builds-up-military-presence-near-cuba-as-trump-speaks-of-liberating-the-island?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss
 - **Trump says US has 'opportunity to liberate Cuba' as Díaz-Canel vows to defend island** — MercoPress (2026-12-28 04:23 UTC) — https://en.mercopress.com/2026/12/28/trump-says-us-has-opportunity-to-liberate-cuba-as-diaz-canel-vows-to-defend-island?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss
-- **Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques** — Le Monde.fr (via Google Actualités) (2026-12-28 01:08 UTC) — https://news.google.com/rss/articles/CBMikwJBVV95cUxQTTVhMU9uMUQ4X3duTi1yU2NPR1pHYUxmTmRUYlVRMmJLYU9XbllQSFQ1S0lKVXFkcFNzUTlXUHV6bUk4RFZpRVNWd19nWWxFNDBuYTBGTVpZUDNScW5sOGxEWHRIMzZxV1ZKT2FZSi1fbVl4Y2hkWnUyRVhmY0JXXzJqb3o0dDduZUxESWMxSUJXOVMtNGw4bTVNcjFLM1V1dWhnelIydUs3Z05VanIyN2VGa2FNNzBSTDY5TlpaUDRBOUVRU0cxVEh3Y280ZGhWWmh0WUNmTUxBdEJoSjFPa1hybHhZeFN0NmFzWmZfT2NZclZZNHhLZmk0aVFtSEt2eGpvRnd0MGZ1MWpwbWFyTzRyVQ?oc=5
 
 ## 9. Asie et Océanie
 - **Fortes chutes de neige prévues sur la côte de la mer du Japon** — NHK World (via Google Actualités) (2026-12-31 21:24 UTC) — https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaSFV0SDhoSWM5XzVHNHVQME9tNlFjWm5xa0dpUjl4MVRfWUNuZDY1ZlRoN1VmVnVoMVNVX1ZUeUNqelhveUtwWmZOT19vTWxzaHRHbjV6T1dnazJrQXVWcU04NDlMc0U?oc=5
